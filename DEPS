@@ -13,7 +13,7 @@ vars = {
   # Set to true to use deps bundled in node.
   'build_upstream_node': False,
 
-  'abseil_revision': '3559b136630cbc489859380e4e5dab1c868cb4c7',
+  'abseil_revision': '0ae72b8d8f558a4e711d087951c107033ddfcc45',
   'abseil_url': 'https://chromium.googlesource.com/chromium/src/third_party/abseil-cpp.git',
 
   'build_revision': 'b343247d8a2742e878026a13be01c63141d56b17',
@@ -43,7 +43,7 @@ vars = {
   'clang_revision': '4cee251627d3ed3357f38f5fc61eab37babff6b9',
   'clang_url': 'https://chromium.googlesource.com/chromium/src/tools/clang.git',
 
-  'depot_tools_revision': '2960e876ad78502c616e27e1a89b9e01ca77ca7e',
+  'depot_tools_revision': '2e69d2953ddf4a4c671c701773991ff68475db00',
   'depot_tools_url': 'https://chromium.googlesource.com/chromium/tools/depot_tools.git',
 
   # Fetch configuration files required for the 'use_remoteexec' gn arg
@@ -86,16 +86,16 @@ vars = {
   'markupsafe_revision': '4256084ae14175d38a3ff7d739dca83ae49ccec6',
   'markupsafe_url': 'https://chromium.googlesource.com/chromium/src/third_party/markupsafe.git',
 
-  'node_revision': '00229c36c942386f7784232e27b876c7f6a67b85',
+  'node_revision': '1acb045750c9c6f875d0742eb19155f46612867c',
   'node_url': 'https://chromium.googlesource.com/external/github.com/v8/node.git',
 
   'trace_common_revision' : '0767e40b45579fdc006d0f6dacc6e3c1e6451987',
   'trace_common_url': 'https://chromium.googlesource.com/chromium/src/base/trace_event/common.git',
 
-  'v8_revision': 'f47face6ecbcf931ce1a6cb30c17b89d2295f890',
+  'v8_revision': '554b79fced5abf54f8b41c9fd6f569edc0692f2d',
   'v8_url': 'https://chromium.googlesource.com/v8/v8.git',
 
-  'zlib_revision': '401d1853956d408bfd327ee5e54c1c7b67086f87',
+  'zlib_revision': '02826dbec8efeccfcd8960142c75fd704f0ddd03',
   'zlib_url': 'https://chromium.googlesource.com/chromium/src/third_party/zlib.git',
 
   'simdutf_revision': 'f7356eed293f8208c40b3c1b344a50bd70971983',
