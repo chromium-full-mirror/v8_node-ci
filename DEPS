@@ -86,13 +86,13 @@ vars = {
   'markupsafe_revision': '4256084ae14175d38a3ff7d739dca83ae49ccec6',
   'markupsafe_url': 'https://chromium.googlesource.com/chromium/src/third_party/markupsafe.git',
 
-  'node_revision': 'b0e768aec86c39363c2450cf83fc3b3c7d66b63f',
+  'node_revision': '797658452ceea12e5b13e94657ac38a0f158740e',
   'node_url': 'https://chromium.googlesource.com/external/github.com/v8/node.git',
 
   'trace_common_revision' : '0767e40b45579fdc006d0f6dacc6e3c1e6451987',
   'trace_common_url': 'https://chromium.googlesource.com/chromium/src/base/trace_event/common.git',
 
-  'v8_revision': '15daec141b73f77c2ef136097a44668b7195a775',
+  'v8_revision': 'd4b9a2c7f951a19486b92674b32940bb82e67143',
   'v8_url': 'https://chromium.googlesource.com/v8/v8.git',
 
   'zlib_revision': '02826dbec8efeccfcd8960142c75fd704f0ddd03',
