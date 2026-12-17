@@ -13,7 +13,7 @@ vars = {
   # Set to true to use deps bundled in node.
   'build_upstream_node': False,
 
-  'abseil_revision': '0ae72b8d8f558a4e711d087951c107033ddfcc45',
+  'abseil_revision': '15cb70d30d92e58522fd48e09479e27e906250c8',
   'abseil_url': 'https://chromium.googlesource.com/chromium/src/third_party/abseil-cpp.git',
 
   'build_revision': 'b343247d8a2742e878026a13be01c63141d56b17',
@@ -43,7 +43,7 @@ vars = {
   'clang_revision': '4cee251627d3ed3357f38f5fc61eab37babff6b9',
   'clang_url': 'https://chromium.googlesource.com/chromium/src/tools/clang.git',
 
-  'depot_tools_revision': '2e69d2953ddf4a4c671c701773991ff68475db00',
+  'depot_tools_revision': '6c365a2e3ff5e78c24a658d46fd88f355773c0e3',
   'depot_tools_url': 'https://chromium.googlesource.com/chromium/tools/depot_tools.git',
 
   # Fetch configuration files required for the 'use_remoteexec' gn arg
@@ -65,13 +65,13 @@ vars = {
   'dragonbox_revision': '6c7c925b571d54486b9ffae8d9d18a822801cbda',
   'dragonbox_url': 'https://chromium.googlesource.com/external/github.com/jk-jeon/dragonbox.git',
 
-  'fast_float_revision': '517e6b8e008341fc4ebf80cc709d8b51610a888e',
+  'fast_float_revision': 'dd25733fc73159330a883da357632ca517e17703',
   'fast_float_url': 'https://chromium.googlesource.com/external/github.com/fastfloat/fast_float.git',
 
   'fp16_revision': '782eea126dc5c755827be751a099eb01826175cf',
   'fp16_url': 'https://chromium.googlesource.com/external/github.com/Maratyszcza/FP16.git',
 
-  'googletest_revision': 'a46a6012a133c7c0929fdae55b321c2fe65f3c5f',
+  'googletest_revision': '784e0bed096412f1ce2e623283478ad0019411a8',
   'googletest_url': 'https://chromium.googlesource.com/external/github.com/google/googletest.git',
 
   'highway_revision': '2607d3b5b0113992fe84d3848859eae13b3b52c1',
@@ -86,16 +86,16 @@ vars = {
   'markupsafe_revision': '4256084ae14175d38a3ff7d739dca83ae49ccec6',
   'markupsafe_url': 'https://chromium.googlesource.com/chromium/src/third_party/markupsafe.git',
 
-  'node_revision': '2e72fe4cd7f1e730d8c5f3f13effd2746195f3fc',
+  'node_revision': 'f545519338424506fd041e2390be17617eecfa3b',
   'node_url': 'https://chromium.googlesource.com/external/github.com/v8/node.git',
 
   'trace_common_revision' : '0767e40b45579fdc006d0f6dacc6e3c1e6451987',
   'trace_common_url': 'https://chromium.googlesource.com/chromium/src/base/trace_event/common.git',
 
-  'v8_revision': 'd4b9a2c7f951a19486b92674b32940bb82e67143',
+  'v8_revision': '38a39fc961133119520a312cb7d7b3181f20d9a0',
   'v8_url': 'https://chromium.googlesource.com/v8/v8.git',
 
-  'zlib_revision': '02826dbec8efeccfcd8960142c75fd704f0ddd03',
+  'zlib_revision': '2bc27e9ae6db9657f61fe645a7b1c7c922ba195a',
   'zlib_url': 'https://chromium.googlesource.com/chromium/src/third_party/zlib.git',
 
   'simdutf_revision': 'f7356eed293f8208c40b3c1b344a50bd70971983',
